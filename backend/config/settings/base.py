@@ -1,5 +1,5 @@
 """
-Base Django settings for NSN project.
+Base Django settings for TaskNest project.
 """
 from pathlib import Path
 from datetime import timedelta
@@ -15,7 +15,7 @@ load_dotenv(BASE_DIR / '.env')
 sys.path.insert(0, str(BASE_DIR))
 sys.path.insert(0, str(BASE_DIR / 'apps'))
 
-SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', 'django-insecure-nsn-ultimate-product-bible-crazy-key-2026')
+SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
 
 DEBUG = True
 
@@ -37,7 +37,7 @@ INSTALLED_APPS = [
     'corsheaders',
     'channels',
 
-    # NSN Apps
+    # TaskNest Apps
     'apps.accounts',
     'apps.tasks',
     'apps.timer',

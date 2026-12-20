@@ -3,7 +3,7 @@
 
 import { BACKEND_BASE } from "./api-config";
 import { getAccessToken, getCurrentUser } from "./auth-store";
-import type { ProofKind, Project, ProjectTask } from "./nsn-data";
+import type { ProofKind, Project, ProjectTask } from "./tasknest-data";
 
 export type ProjectKind = "Hackathon" | "Startup" | "Project" | "Coursework";
 

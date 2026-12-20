@@ -315,7 +315,7 @@ Users earn Pet XP from:
 ### Team Economy: Contribution Score
 
 #### Definition
-Contribution Score is **not a currency**. It is a statistic measuring a member's actual verified contribution to projects (e.g., *Navneet: 85%*, *Aarav: 65%*, *Diya: 72%*).
+Contribution Score is **not a currency**. It is a statistic measuring a member's actual verified contribution to projects (e.g., *Navneet: 85%*, *Rigger: 60%*, *Chubba: 72%*).
 
 #### Contribution Rules
 * Contribution increases **only when Leader Approves Submitted Work**.

@@ -2,7 +2,7 @@
 
 import { BACKEND_BASE } from "./api-config";
 import { getAccessToken, getCurrentUser, saveCurrentUser, type AuthUser } from "./auth-store";
-import { boss as defaultBoss, tasks as seedTasks, type Task, type VerificationMode } from "./nsn-data";
+import { boss as defaultBoss, tasks as seedTasks, type Task, type VerificationMode } from "./tasknest-data";
 import { triggerReward } from "./rewards";
 
 export const MIN_ACTIVE_SECONDS = 30;

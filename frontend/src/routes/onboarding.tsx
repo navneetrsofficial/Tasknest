@@ -2,7 +2,7 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { Check, Sparkles, UserCheck } from "lucide-react";
 import { useState } from "react";
 
-import { NsnLogo } from "@/components/nsn/AppShell";
+import { TaskNestLogo } from "@/components/tasknest/AppShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -103,7 +103,7 @@ function Onboarding() {
   return (
     <div className="flex min-h-screen bg-background">
       <aside className="hidden w-64 shrink-0 flex-col border-r border-border bg-sidebar px-5 py-6 md:flex">
-        <NsnLogo sub={false} />
+        <TaskNestLogo sub={false} />
         <ol className="mt-10 space-y-5">
           {steps.map((label, i) => (
             <li key={label} className="flex items-center gap-3 text-sm">

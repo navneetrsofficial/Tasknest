@@ -26,7 +26,7 @@ import {
 } from "@/components/ui/dialog";
 import { Textarea } from "@/components/ui/textarea";
 import { DEFAULT_USER, getCurrentUser, type AuthUser } from "@/lib/auth-store";
-import type { Task } from "@/lib/nsn-data";
+import type { Task } from "@/lib/tasknest-data";
 import {
   MIN_ACTIVE_SECONDS,
   MIN_PROOF_LENGTH,

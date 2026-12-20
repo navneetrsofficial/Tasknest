@@ -3,9 +3,9 @@ import { Gem, Swords, Zap, MessageSquareWarning, RotateCcw, ShieldAlert } from "
 import { useEffect, useState } from "react";
 
 import bossHydra from "@/assets/boss-hydra.jpg";
-import { AppShell, PageHeader } from "@/components/nsn/AppShell";
+import { AppShell, PageHeader } from "@/components/tasknest/AppShell";
 import { Button } from "@/components/ui/button";
-import { boss } from "@/lib/nsn-data";
+import { boss } from "@/lib/tasknest-data";
 import {
   applyVerifiedProgress,
   completeActionQuest,

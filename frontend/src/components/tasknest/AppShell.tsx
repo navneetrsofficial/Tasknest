@@ -62,7 +62,7 @@ const groups: { heading: string; items: NavItem[] }[] = [
   },
 ];
 
-export function NsnLogo({ sub = true }: { sub?: boolean }) {
+export function TaskNestLogo({ sub = true }: { sub?: boolean }) {
   return (
     <Link to="/" className="block">
       <div className="font-display text-xl tracking-[0.18em] text-foreground">
@@ -206,7 +206,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
       <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-sidebar-border bg-sidebar lg:flex">
         <div className="px-5 py-5">
-          <NsnLogo />
+          <TaskNestLogo />
         </div>
 
         <nav className="flex-1 space-y-6 overflow-y-auto px-3 pb-4">
@@ -263,7 +263,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="sticky top-0 z-20 flex items-center gap-4 border-b border-border bg-background/85 px-5 py-3 backdrop-blur">
           <div className="lg:hidden">
-            <NsnLogo sub={false} />
+            <TaskNestLogo sub={false} />
           </div>
 
           <div className="ml-auto flex items-center gap-3">

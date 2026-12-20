@@ -1,6 +1,6 @@
 import { BACKEND_BASE } from "./api-config";
 import { getAccessToken, type AuthUser } from "./auth-store";
-import type { Task } from "./nsn-data";
+import type { Task } from "./tasknest-data";
 import { getLocalDateKey } from "./quest-store";
 
 export interface NotificationItem {

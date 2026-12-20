@@ -1,4 +1,4 @@
-// Demo data for NSN. Front-end only — no backend yet.
+// Seed & domain types for TaskNest.
 
 export type VerificationMode =
   | "first_quest"

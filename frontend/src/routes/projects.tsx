@@ -2,7 +2,7 @@ import { createFileRoute, Link, Outlet, useChildMatches } from "@tanstack/react-
 import { FolderKanban, Plus, Sparkles, Users, Layers, Rocket, Trophy } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { AppShell, PageHeader } from "@/components/nsn/AppShell";
+import { AppShell, PageHeader } from "@/components/tasknest/AppShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";

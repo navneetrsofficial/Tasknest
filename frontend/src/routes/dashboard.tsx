@@ -4,11 +4,11 @@ import { useEffect, useState } from "react";
 import { Bar, BarChart, ResponsiveContainer, XAxis, Tooltip } from "recharts";
 
 import heroCastle from "@/assets/hero-castle.jpg";
-import { AppShell, Meter, PageHeader, StatCard } from "@/components/nsn/AppShell";
-import { StreakCountdownCard, VerifiedQuestList } from "@/components/nsn/QuestSystem";
+import { AppShell, Meter, PageHeader, StatCard } from "@/components/tasknest/AppShell";
+import { StreakCountdownCard, VerifiedQuestList } from "@/components/tasknest/QuestSystem";
 import { DEFAULT_USER, getCurrentUser, getPetImage, type AuthUser } from "@/lib/auth-store";
 import { buildLocalAnalyticsFallback, fetchAnalyticsSummary } from "@/lib/activity-store";
-import { achievements, pet as defaultPet, tasks as seedTasks, type Task } from "@/lib/nsn-data";
+import { achievements, pet as defaultPet, tasks as seedTasks, type Task } from "@/lib/tasknest-data";
 import { getAllQuests } from "@/lib/quest-store";
 
 export const Route = createFileRoute("/dashboard")({

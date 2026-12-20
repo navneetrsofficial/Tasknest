@@ -14,7 +14,7 @@ import {
   XAxis,
 } from "recharts";
 
-import { AppShell, PageHeader, StatCard } from "@/components/nsn/AppShell";
+import { AppShell, PageHeader, StatCard } from "@/components/tasknest/AppShell";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   buildLocalAnalyticsFallback,

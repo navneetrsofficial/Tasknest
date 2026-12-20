@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Plus, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { AppShell, PageHeader } from "@/components/nsn/AppShell";
-import { StreakCountdownCard, VerifiedQuestList } from "@/components/nsn/QuestSystem";
+import { AppShell, PageHeader } from "@/components/tasknest/AppShell";
+import { StreakCountdownCard, VerifiedQuestList } from "@/components/tasknest/QuestSystem";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { tasks as seedTasks, type Task } from "@/lib/nsn-data";
+import { tasks as seedTasks, type Task } from "@/lib/tasknest-data";
 import { addCustomQuest, getAllQuests } from "@/lib/quest-store";
 import { playAudioEffect } from "@/lib/rewards";
 

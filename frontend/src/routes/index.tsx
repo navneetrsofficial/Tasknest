@@ -3,7 +3,7 @@ import { AlertCircle, ArrowRight, ShieldCheck } from "lucide-react";
 import { useState } from "react";
 
 import heroCastle from "@/assets/hero-castle.jpg";
-import { NsnLogo } from "@/components/nsn/AppShell";
+import { TaskNestLogo } from "@/components/tasknest/AppShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { loginUser } from "@/lib/auth-store";
@@ -76,7 +76,7 @@ function Landing() {
       <div className="noir-veil absolute inset-0" />
 
       <div className="relative z-10 flex min-h-screen flex-col px-6 py-6 sm:px-12">
-        <NsnLogo />
+        <TaskNestLogo />
 
         <div className="flex flex-1 flex-col items-start justify-end gap-12 py-12 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-md">

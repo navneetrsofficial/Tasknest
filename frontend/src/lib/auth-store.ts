@@ -250,7 +250,7 @@ export async function loginUser(credentials: {
     console.warn("Backend auth fetch failed:", err);
     return {
       success: false,
-      error: "Cannot reach the TaskNest server. Make sure the backend is running on port 8000.",
+      error: "Cannot reach the TaskNest server. If it was sleeping, please wait ~30 seconds and try again.",
     };
   }
 }
@@ -322,7 +322,7 @@ export async function registerUser(details: {
     console.warn("Backend register API unreachable:", err);
     return {
       success: false,
-      error: "Cannot reach the TaskNest server. Make sure the backend is running on port 8000.",
+      error: "Cannot reach the TaskNest server. If it was sleeping, please wait ~30 seconds and try again.",
     };
   }
 }

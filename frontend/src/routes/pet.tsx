@@ -2,10 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Heart, Skull, Utensils, Sparkles } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { AppShell, Meter, PageHeader } from "@/components/nsn/AppShell";
+import { AppShell, Meter, PageHeader } from "@/components/tasknest/AppShell";
 import { Button } from "@/components/ui/button";
 import { getCurrentUser, getPetImage, saveCurrentUser, type AuthUser } from "@/lib/auth-store";
-import { evolutionPath, pet as defaultPet, petMemorial } from "@/lib/nsn-data";
+import { evolutionPath, pet as defaultPet, petMemorial } from "@/lib/tasknest-data";
 import { completeActionQuest } from "@/lib/quest-store";
 import { triggerReward } from "@/lib/rewards";
 import { cn } from "@/lib/utils";

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Plus, UserPlus, Users, Check } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { AppShell, PageHeader } from "@/components/nsn/AppShell";
+import { AppShell, PageHeader } from "@/components/tasknest/AppShell";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
